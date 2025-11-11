@@ -1,4 +1,9 @@
-__pycache../
+__pycache__/
+*.pyc
+.venv
 .venv/
 env/
 study_planner.db
+sessions_export.csv
+idea/
+.idea/workspace.xml
